@@ -1,9 +1,7 @@
-# 💰 Expense Tracker
+>Expense Tracker
+  A simple Expense Tracker built using HTML, CSS, and JavaScript.
 
-A simple Expense Tracker built using HTML, CSS, and JavaScript.
-
-## 🚀 Features
-
+>Features
 - Add Income
 - Add Expense
 - Delete Transaction
@@ -11,15 +9,13 @@ A simple Expense Tracker built using HTML, CSS, and JavaScript.
 - Local Storage Support
 - Responsive Design
 
-## 🛠 Technologies Used
-
+>Technologies Used
 - HTML5
 - CSS3
 - JavaScript (ES6)
 - Local Storage API
 
-## 📂 Project Structure
-
+>Project Structure
 ```
 expense-tracker/
 │── index.html
@@ -28,18 +24,15 @@ expense-tracker/
 │── README.md
 ```
 
-## ▶️ How to Run
-
+>How to Run
 1. Download or clone the repository.
 2. Open the project folder.
 3. Double-click `index.html` or run it using Live Server.
 
-## 📸 Screenshot
-
+>Screenshot
 Add a screenshot here after completing the project.
 
-## 📈 Future Improvements
-
+>Future Improvements
 - Edit Transactions
 - Search Transactions
 - Monthly Reports
@@ -47,6 +40,5 @@ Add a screenshot here after completing the project.
 - Charts using Chart.js
 - Dark Mode
 
-## 👨‍💻 Author
-
+>Author
 ZAKI ANWAR
